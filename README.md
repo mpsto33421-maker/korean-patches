@@ -4,10 +4,9 @@
 
 ## 패치 목록
 
-아직 올라온 패치가 없습니다.
-
 | 게임 | 플랫폼 | 패치 버전 | 대상 게임 버전 | 받기 |
 | --- | --- | --- | --- | --- |
+| [학교에서 있었던 무서운 이야기 S](kowai-hanashi-s/README.md) | PS1 | v1.95 | 일본어판 | [받기](https://github.com/mpsto33421-maker/korean-patches/releases/tag/kowai-hanashi-s-v1.95) |
 
 ## 폴더 구성
 
