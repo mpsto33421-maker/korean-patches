@@ -40,4 +40,4 @@ P.T. PC Port 코드는 MIT License(Copyright (c) 2026 LoreanXavier), 포함된 N
 
 | 항목 | 값 |
 | --- | --- |
-| 배포 ZIP SHA-256 | `8513bbc9e7d02eb3b00db532af95e8da113761685572d60c67724c7507b0ed6f` |
+| 배포 ZIP SHA-256 | `03a7064e99d009f8758ad25cc55003d9eaed40533001c07604f56c5d470a9f32` |

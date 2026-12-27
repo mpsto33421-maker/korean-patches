@@ -9,6 +9,7 @@
 | [학교에서 있었던 무서운 이야기 S](kowai-hanashi-s/README.md) | PS1 | v1.95 | 일본어판 | [받기](https://github.com/mpsto33421-maker/korean-patches/releases/tag/kowai-hanashi-s-v1.95) |
 | [샤먼킹 스피리트 오브 샤먼](shaman-king-spirit-of-shamans/README.md) | PS1 | v2.1 | 일본어판 | [받기](https://github.com/mpsto33421-maker/korean-patches/releases/tag/shaman-king-spirit-of-shamans-v2.1) |
 | [P.T. PC Port](pt-pc-port/README.md) | PC (Windows) | v1.0.8 | 1.0.8 | [받기](https://github.com/mpsto33421-maker/korean-patches/releases/tag/pt-pc-port-v1.0.8) |
+| [사일런트 힐: 다운포어](downpour-recomp/README.md) | PC (DownpourRecomp), Xbox 360 | v0.3.3 | Recomp 1.1.6 | [받기](https://github.com/mpsto33421-maker/korean-patches/releases/tag/downpour-recomp-v0.3.3) |
 
 ## 폴더 구성
 
